@@ -1,7 +1,7 @@
 Welcome to the rl-portfolio wiki!
 
 # Installation
-Include some stuff here about installing the gym and adding agent paths to a Jupyter Notebook
+_Include some stuff here about installing the gym and adding agent paths to a Jupyter Notebook_
 
 # Project Contents
 The project can be broken into two components: 
